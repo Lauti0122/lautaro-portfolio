@@ -123,6 +123,28 @@ export const projects: Project[] = [
     side: { src: "/work/turnolab-m.jpg", width: 780, height: 1600, phone: true },
   },
   {
+    slug: "bioxia",
+    cover: "/covers/bioxia.jpg",
+    title: "Bioxia",
+    kind: "SaaS para laboratorios bioquímicos",
+    client: "Producto propio",
+    url: "https://bioxia.up.railway.app/",
+    urlLabel: "bioxia.up.railway.app",
+    summary:
+      "Sistema de gestión para laboratorios de análisis clínicos. Reúne pacientes, órdenes, resultados, informes y facturación a obras sociales en un solo lugar, y trae la historia completa del sistema anterior.",
+    points: [
+      "Lectura de recetas con IA: de la foto salen el paciente, la cobertura y las prácticas",
+      "Carga de resultados con valores de referencia y los últimos valores del paciente al lado",
+      "Informe en PDF con la marca de cada laboratorio",
+      "Portal donde el paciente ve sus resultados con DNI y código",
+      "Facturación mensual a obras sociales, con presentaciones, cobros y débitos",
+      "Varios laboratorios en la misma plataforma, cada uno con sus datos aislados",
+    ],
+    stack: ["Next.js", "NestJS", "PostgreSQL", "TypeScript", "Tailwind CSS"],
+    shot: "/work/bioxia-d.jpg",
+    side: { src: "/work/bioxia-m.jpg", width: 780, height: 1600, phone: true },
+  },
+  {
     slug: "importcuyo",
     cover: "/covers/importcuyo.jpg",
     title: "Import Cuyo",
@@ -244,7 +266,7 @@ export const facts = [
     prefix: "+",
     label: "años programando, desde que me recibí en 2021",
   },
-  { value: 7, label: "productos en producción para clientes y propios" },
+  { value: 8, label: "productos en producción para clientes y propios" },
   {
     value: 700,
     prefix: "+",
